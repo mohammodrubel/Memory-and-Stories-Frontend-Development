@@ -69,7 +69,7 @@ describe("<ImageUpload />", () => {
   it("calls uploadFn and onChange with the returned URL on successful upload", async () => {
     const onChange = vi.fn();
     const uploadFn = vi.fn().mockResolvedValue({
-      data: { data: { url: "http://localhost:9000/uploads/pic-1.png" } },
+      data: { data: { url: "https://api.memoryandstories.com/uploads/pic-1.png" } },
     });
     renderWithStore(
       <ImageUpload value="" onChange={onChange} uploadFn={uploadFn as any} />
@@ -78,7 +78,7 @@ describe("<ImageUpload />", () => {
     fireEvent.change(input, { target: { files: [makeFile()] } });
     await waitFor(() => expect(uploadFn).toHaveBeenCalledTimes(1));
     await waitFor(() =>
-      expect(onChange).toHaveBeenCalledWith("http://localhost:9000/uploads/pic-1.png")
+      expect(onChange).toHaveBeenCalledWith("https://api.memoryandstories.com/uploads/pic-1.png")
     );
   });
 
