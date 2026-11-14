@@ -1,0 +1,203 @@
+
+[2m$ eslint[22m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/auth/page.tsx[24m[0m
+[0m  [2m70:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m91:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/booking/page.tsx[24m[0m
+[0m  [2m67:19[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/checkout/page.tsx[24m[0m
+[0m   [2m31:9[22m   [33mwarning[39m  'router' is assigned a value but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m117:19[22m  [31merror[39m    Unexpected any. Specify a different type     [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/packages/[id]/page.tsx[24m[0m
+[0m   [2m4:10[22m  [33mwarning[39m  'motion' is defined but never used                               [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m5:16[22m  [33mwarning[39m  'Calendar' is defined but never used                             [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m5:41[22m  [33mwarning[39m  'DollarSign' is defined but never used                           [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m34:30[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m46:40[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m66:29[22m  [31merror[39m    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  [2mreact/no-unescaped-entities[22m[0m
+[0m  [2m69:55[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m96:65[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m97:67[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m98:60[22m  [31merror[39m    Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/packages/page.tsx[24m[0m
+[0m   [2m61:33[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m90:40[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m109:71[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/portfolio/page.tsx[24m[0m
+[0m  [2m25:9[22m  [33mwarning[39m  The 'categories' logical expression could make the dependencies of useMemo Hook (at line 33) change on every render. To fix this, wrap the initialization of 'categories' in its own useMemo() Hook  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/(publicLayout)/services/page.tsx[24m[0m
+[0m  [2m57:31[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/banner/page.tsx[24m[0m
+[0m  [2m115:29[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m203:34[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/bookings/page.tsx[24m[0m
+[0m  [2m38:7[22m   [33mwarning[39m  'STATUSES' is assigned a value but only used as a type  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m68:21[22m  [31merror[39m    Unexpected any. Specify a different type                [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m80:21[22m  [31merror[39m    Unexpected any. Specify a different type                [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/category/page.tsx[24m[0m
+[0m   [2m84:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m89:25[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m102:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m161:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/invoices/page.tsx[24m[0m
+[0m  [2m102:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/orders/page.tsx[24m[0m
+[0m   [2m8:17[22m  [33mwarning[39m  'X' is defined but never used             [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m22:21[22m  [31merror[39m    Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m32:23[22m  [31merror[39m    Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m87:37[22m  [31merror[39m    Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/packages/page.tsx[24m[0m
+[0m  [2m32:44[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m36:29[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m51:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m93:35[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/page.tsx[24m[0m
+[0m  [2m108:53[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m167:57[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/portfolio/page.tsx[24m[0m
+[0m  [2m132:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m137:22[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m155:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m192:31[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m227:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m347:40[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/products/page.tsx[24m[0m
+[0m  [2m113:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m118:22[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m136:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m198:34[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/services/page.tsx[24m[0m
+[0m   [2m48:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m119:35[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/admin/users/page.tsx[24m[0m
+[0m   [2m62:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m132:31[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/layout.tsx[24m[0m
+[0m  [2m19:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/page.tsx[24m[0m
+[0m   [2m22:36[22m  [31merror[39m  Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m53:50[22m  [31merror[39m  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  [2mreact/no-unescaped-entities[22m[0m
+[0m  [2m100:53[22m  [31merror[39m  Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m143:57[22m  [31merror[39m  Unexpected any. Specify a different type                         [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/user/bookings/page.tsx[24m[0m
+[0m  [2m53:17[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/user/invoices/page.tsx[24m[0m
+[0m  [2m106:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/user/profile/page.tsx[24m[0m
+[0m  [2m26:7[22m   [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/dashboard/user/profile/page.tsx:26:7[0m
+[0m  24 |   useEffect(() => {[0m
+[0m  25 |     if (profileData?.data) {[0m
+[0m> 26 |       setForm({[0m
+[0m     |       ^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  27 |         name: profileData.data.name || "",[0m
+[0m  28 |         email: profileData.data.email || "",[0m
+[0m  29 |       });  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m  [2m49:19[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/app/redux/fetchers/overview/overviewApi.tsx[24m[0m
+[0m  [2m10:45[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/Navigation.tsx[24m[0m
+[0m  [2m20:36[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m21:41[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/ServicesSection.tsx[24m[0m
+[0m   [2m5:8[22m   [33mwarning[39m  'Link' is defined but never used          [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m64:31[22m  [31merror[39m    Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/form/ImageUpload.tsx[24m[0m
+[0m  [2m60:59[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m62:24[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m62:38[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m64:43[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m66:19[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/form/ServiceForm.tsx[24m[0m
+[0m  [2m14:14[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m35:7[22m   [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/form/ServiceForm.tsx:35:7[0m
+[0m  33 |   useEffect(() => {[0m
+[0m  34 |     if (editData) {[0m
+[0m> 35 |       setForm({[0m
+[0m     |       ^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  36 |         title: editData.title || "",[0m
+[0m  37 |         description: editData.description || "",[0m
+[0m  38 |       });  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m  [2m72:21[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m85:21[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/form/packageForm.tsx[24m[0m
+[0m   [2m51:42[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m56:35[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m58:39[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m63:49[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m73:14[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m92:7[22m   [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/components/form/packageForm.tsx:92:7[0m
+[0m  90 |     if (editData) {[0m
+[0m  91 |       const transformedData = transformApiToFormData(editData);[0m
+[0m> 92 |       setService(transformedData);[0m
+[0m     |       ^^^^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  93 |     }[0m
+[0m  94 |   }, [editData]);[0m
+[0m  95 |  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m  [2m195:21[22m  [31merror[39m  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m264:38[22m  [31merror[39m  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                [2mreact/no-unescaped-entities[22m[0m
+[0m  [2m264:46[22m  [31merror[39m  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                [2mreact/no-unescaped-entities[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/tests/components/ImageUpload.test.tsx[24m[0m
+[0m  [2m44:71[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m57:71[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m75:71[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4m/home/niloy-roy/Desktop/P/minhaj_shishir/apps/web/tests/redux/cartSlice.test.ts[24m[0m
+[0m  [2m10:22[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[31m[1m✖ 90 problems (82 errors, 8 warnings)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m
+[41m[31m[[39m[49m[41m[30mELIFECYCLE[39m[49m[41m[31m][39m[49m [31mCommand failed with exit code 1.[39m
