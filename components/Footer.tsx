@@ -104,11 +104,17 @@ export default function Footer() {
               Legal
             </h4>
             <ul className="space-y-3">
-              {["Privacy Policy", "Terms of Service", "Refund Policy"].map((t) => (
-                <li key={t}>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-                    {t}
-                  </a>
+              {[
+                { label: "Privacy Policy", href: "#" },
+                { label: "Terms & Conditions", href: "/terms-and-conditions" },
+              ].map((t) => (
+                <li key={t.label}>
+                  <Link
+                    href={t.href}
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  >
+                    {t.label}
+                  </Link>
                 </li>
               ))}
             </ul>
